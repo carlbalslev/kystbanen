@@ -45,18 +45,26 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            gap: 10px;
+        }
+
+        .header-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            flex-shrink: 0;
         }
 
         .header-title {
             font-size: 1.5rem;
             font-weight: 700;
             color: #f0f4ff;
-            display: flex;
-            align-items: center;
-            gap: 10px;
         }
 
-        .header-title .route-text { flex: 1; }
+        .header-title .route-text {
+            display: block;
+            white-space: nowrap;
+        }
 
         .dir-reason {
             font-size: 0.6rem;
@@ -458,11 +466,13 @@
             <div class="header">
                 <div class="header-route">
                     <span>Kystbanen${reasonText ? ' · ' + reasonText : ''}</span>
-                    <button class="refresh-btn" onclick="openSettings()">⚙ Indstillinger</button>
+                    <div class="header-actions">
+                        <button class="swap-btn" title="Byt retning" onclick="swapDir()">⇄</button>
+                        <button class="refresh-btn" onclick="openSettings()">⚙ Indstillinger</button>
+                    </div>
                 </div>
                 <div class="header-title">
                     <span class="route-text">${from.name} → ${to.name}</span>
-                    <button class="swap-btn" title="Byt retning" onclick="swapDir()">⇄</button>
                 </div>
             </div>
             <div id="trains" class="trains">
