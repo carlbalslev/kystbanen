@@ -45,18 +45,25 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
+            gap: 10px;
+        }
+
+        .route-actions {
+            display: flex;
+            justify-content: flex-end;
+            margin-top: 10px;
         }
 
         .header-title {
             font-size: 1.5rem;
             font-weight: 700;
             color: #f0f4ff;
-            display: flex;
-            align-items: center;
-            gap: 10px;
         }
 
-        .header-title .route-text { flex: 1; }
+        .header-title .route-text {
+            display: block;
+            white-space: nowrap;
+        }
 
         .dir-reason {
             font-size: 0.6rem;
@@ -217,9 +224,9 @@
             background: #1e3a6e;
             border: 1px solid #2a5298;
             color: #e2f0ff;
-            width: 38px; height: 38px;
-            border-radius: 9px;
-            font-size: 1.1rem;
+            width: 42px; height: 42px;
+            border-radius: 10px;
+            font-size: 1.2rem;
             cursor: pointer;
             flex-shrink: 0;
         }
@@ -462,6 +469,8 @@
                 </div>
                 <div class="header-title">
                     <span class="route-text">${from.name} → ${to.name}</span>
+                </div>
+                <div class="route-actions">
                     <button class="swap-btn" title="Byt retning" onclick="swapDir()">⇄</button>
                 </div>
             </div>
