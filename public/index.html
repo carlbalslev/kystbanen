@@ -265,7 +265,10 @@
             color: #e2f0ff;
             width: 46px; height: 46px;
             border-radius: 12px;
-            font-size: 1.35rem;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.45rem;
             cursor: pointer;
             flex-shrink: 0;
         }
@@ -513,7 +516,7 @@
                         <span class="route-station">${from.name}</span>
                         <span class="route-station">${to.name}</span>
                     </div>
-                    <button class="swap-btn" title="Byt retning" onclick="swapDir()">⇄</button>
+                    <button class="swap-btn" title="Byt retning" aria-label="Byt retning" onclick="swapDir()">⇅</button>
                 </div>
             </div>
             <div id="trains" class="trains">
