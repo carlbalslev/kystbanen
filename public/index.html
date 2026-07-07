@@ -34,22 +34,22 @@
         .container { width: 100%; max-width: 420px; }
 
         .header {
-            margin-bottom: 24px;
-            margin-top: -8px;
+            margin-bottom: 22px;
+            margin-top: -12px;
         }
 
         .header-meta,
         .header-route {
-            font-size: 0.9rem;
-            font-weight: 700;
+            font-size: 0.78rem;
+            font-weight: 650;
             text-transform: uppercase;
-            letter-spacing: 0.08em;
+            letter-spacing: 0.1em;
             color: #4a6fa5;
             display: flex;
             justify-content: space-between;
             align-items: center;
             gap: 12px;
-            margin-bottom: 8px;
+            margin-bottom: 12px;
         }
 
         .header-brand {
@@ -63,7 +63,7 @@
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 14px;
+            gap: 16px;
         }
 
         .header-actions {
@@ -74,7 +74,7 @@
         }
 
         .header-title {
-            font-size: 1.5rem;
+            font-size: 1.6rem;
             font-weight: 700;
             color: #f0f4ff;
             min-width: 0;
@@ -242,20 +242,30 @@
             background: none;
             border: 1px solid #166534;
             color: #4a6fa5;
-            padding: 8px 13px;
+            padding: 8px 11px;
             border-radius: 8px;
             font-size: 0.85rem;
             font-weight: 700;
             cursor: pointer;
         }
 
+        .settings-btn {
+            width: 34px;
+            height: 34px;
+            padding: 0;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+        }
+
         .swap-btn {
-            background: #166534;
+            background: #0b1f17;
             border: 1px solid #22c55e;
             color: #e2f0ff;
-            width: 54px; height: 54px;
-            border-radius: 14px;
-            font-size: 1.7rem;
+            width: 46px; height: 46px;
+            border-radius: 12px;
+            font-size: 1.35rem;
             cursor: pointer;
             flex-shrink: 0;
         }
@@ -495,7 +505,7 @@
                 <div class="header-meta">
                     <span class="header-brand">Kystbanen${reasonText ? ' · ' + reasonText : ''}</span>
                     <div class="header-actions">
-                        <button class="refresh-btn" onclick="openSettings()">⚙ Indstillinger</button>
+                        <button class="refresh-btn settings-btn" title="Indstillinger" aria-label="Indstillinger" onclick="openSettings()">⚙</button>
                     </div>
                 </div>
                 <div class="route-row">
