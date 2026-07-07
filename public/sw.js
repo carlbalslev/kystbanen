@@ -1,6 +1,6 @@
 // Minimal service worker: cacher kun app-skallen, så den kan starte offline.
 // Live togdata (/api/*) caches ALDRIG — den skal altid være frisk.
-const CACHE = 'naestetog-v2';
+const CACHE = 'naestetog-v3';
 const SHELL = [
     '/', '/index.html',
     '/manifest.json',
