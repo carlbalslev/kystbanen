@@ -49,7 +49,7 @@
             justify-content: space-between;
             align-items: center;
             gap: 12px;
-            margin-bottom: 30px;
+            margin-bottom: 14px;
         }
 
         .header-brand {
@@ -64,6 +64,23 @@
             align-items: center;
             justify-content: space-between;
             gap: 16px;
+        }
+
+        .train-banner {
+            width: 100%;
+            height: clamp(82px, 27vw, 118px);
+            margin-bottom: 22px;
+            overflow: hidden;
+            border-radius: 12px;
+            background: #08131f;
+        }
+
+        .train-banner img {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center;
         }
 
         .header-actions {
@@ -510,6 +527,9 @@
                     <div class="header-actions">
                         <button class="refresh-btn settings-btn" title="Indstillinger" aria-label="Indstillinger" onclick="openSettings()">⚙</button>
                     </div>
+                </div>
+                <div class="train-banner" aria-hidden="true">
+                    <img src="train-header.png" alt="">
                 </div>
                 <div class="route-row">
                     <div class="header-title">

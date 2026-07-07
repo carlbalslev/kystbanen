@@ -1,10 +1,11 @@
 // Minimal service worker: cacher kun app-skallen, så den kan starte offline.
 // Live togdata (/api/*) caches ALDRIG — den skal altid være frisk.
-const CACHE = 'naestetog-v1';
+const CACHE = 'naestetog-v2';
 const SHELL = [
     '/', '/index.html',
     '/manifest.json',
     '/icon-192.png', '/icon-512.png', '/apple-touch-icon.png',
+    '/train-header.png',
 ];
 
 self.addEventListener('install', e => {
