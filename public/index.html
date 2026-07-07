@@ -33,7 +33,10 @@
 
         .container { width: 100%; max-width: 420px; }
 
-        .header { margin-bottom: 28px; }
+        .header {
+            margin-bottom: 24px;
+            margin-top: -8px;
+        }
 
         .header-meta,
         .header-route {
@@ -46,7 +49,7 @@
             justify-content: space-between;
             align-items: center;
             gap: 12px;
-            margin-bottom: 10px;
+            margin-bottom: 8px;
         }
 
         .header-brand {
@@ -56,10 +59,11 @@
             white-space: nowrap;
         }
 
-        .header-direction-action {
+        .route-row {
             display: flex;
-            justify-content: center;
-            margin-top: 14px;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
         }
 
         .header-actions {
@@ -73,11 +77,20 @@
             font-size: 1.5rem;
             font-weight: 700;
             color: #f0f4ff;
+            min-width: 0;
+            flex: 1;
         }
 
-        .header-title .route-text {
+        .route-station {
             display: block;
+            overflow: hidden;
+            text-overflow: ellipsis;
             white-space: nowrap;
+            line-height: 1.12;
+        }
+
+        .route-station + .route-station {
+            margin-top: 4px;
         }
 
         .dir-reason {
@@ -485,10 +498,11 @@
                         <button class="refresh-btn" onclick="openSettings()">⚙ Indstillinger</button>
                     </div>
                 </div>
-                <div class="header-title">
-                    <span class="route-text">${from.name} → ${to.name}</span>
-                </div>
-                <div class="header-direction-action">
+                <div class="route-row">
+                    <div class="header-title">
+                        <span class="route-station">${from.name}</span>
+                        <span class="route-station">${to.name}</span>
+                    </div>
                     <button class="swap-btn" title="Byt retning" onclick="swapDir()">⇄</button>
                 </div>
             </div>
